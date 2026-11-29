@@ -10,13 +10,13 @@ Tu voudrais éduquer ton Bouledogue Français sans cris et sans contrainte 🧘�
 
 ## L'éducation positive comme éthique  
 
-Qu'est-ce que ça veut dire? Ça veut dire que je vais toujours chercher la <span class="highlight">coopération de ton chien</span>, que je vais travailler avec votre binome pour que vous soyez en harmonie, pour que les besoins de ton chien soient comblés et que ça fonctionne avec les tiens.  
-Et l'**obéissance** dans tout ça? On apprend tout ce dont on a besoin bien sûr, mais attention, l'obéissance est un outils ponctuel, pratique pour l'humain, pas une manière de vivre au quotidien pour le chien, trop d'obéissance est maltraitant. 
+Qu'est-ce que ça veut dire? Que je vais toujours chercher la <span class="highlight">coopération de ton chien</span>. Je vais travailler avec votre binome pour que vous soyez en harmonie, pour que les besoins de ton chien soient comblés et que ça fonctionne avec les tiens.   
+Et l'**obéissance** dans tout ça? On apprend tout ce dont on a besoin bien sûr, mais attention, l'obéissance est un outil ponctuel, pratique pour l'humain, pas une manière de vivre au quotidien pour le chien.  
 Tu veux qu'il aille dans son panier et qu'il sache y rester. Ok, avec moi tu apprendras à rendre son panier attrayant.  
 Tu veux qu'il marche au pied par moment parce que c'est pratique. Ok avec moi, tu apprendras à en faire un jeu très marrant.  
 Tu veux qu'il revienne quand tu l'appelles. Ok, avec moi tu apprendras à te rendre plus intéressant-e qu'un copain chien.  
 
-Chien peureux, réactif, agressif, mordeur&nbsp;? Tu es au bon endroit, **je suis spécialisée dans l'accompagnement de la réactivité** ,  avec une approche **d'éducation canine positive**, basée sur <span class="highlight">le respect du chien</span>. Je m'adapte au chien, à votre binôme et à tout le foyer familial.  
+Chien peureux, réactif, agressif, mordeur&nbsp;? Tu es au bon endroit, **je suis spécialisée dans l'accompagnement de la réactivité** ,  avec une approche **d'éducation canine positive**, basée sur <span class="highlight">le respect du chien</span>.  
 
 Ce que je ne vais pas faire: cris, pression psychologique, outils cohercitif, méthodes douloureuses ou inconfortables... Et bien sûr, je ne vais pas faire ça avec toi non plus, ni: te culpabiliser ou t'obliger à être dans une situation qui te met mal à l'aise.  
 
