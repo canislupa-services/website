@@ -49,7 +49,7 @@ Ce que je ne vais pas faire: cris, pression psychologique, outils cohercitif, m�
     <img src="./assets/images/Education-et-obéissance.jpg" alt="Promenade de chien (dogsitting) à Saint-Étienne avec un berger australien" class="card-img" loading="lazy" decoding="async" width="603" height="480">
     <div class="card-content">
       <h3>Dogsitting</h3>
-      <p>Gardes à domicile, balades individuelles ou collectives, accueil centre aéré.</p>
+      <p>Balades collectives en forêt.</p>
       <a href="{{ '/services/#dogsitting-promenade' | relative_url }}">Voir le dogsitting →</a>
     </div>
   </article>
