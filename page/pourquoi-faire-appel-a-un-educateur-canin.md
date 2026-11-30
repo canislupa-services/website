@@ -44,12 +44,32 @@ L'éducation canine ne consiste pas à "corriger" le chien, mais à <span class=
 ![Séance d'éducation canine – travail du jeu et de la relation](../assets/images/Chien-qui-saute-sur-les-invités.jpg)
 
 
-## Une méthode d'éducation canine positive
+## L'éducation positive comme éthique
 
-Mon travail repose sur une **méthode positive**, sans violence ni contrainte.  
-Je cherche à comprendre pourquoi ton chien agit comme il le fait, je t'aide à lire ses signaux de communication, puis je te propose des exercices adaptés.
+Qu'est-ce que ça veut dire?  
+👉 Que je vais toujours chercher la coopération de ton chien. Je vais travailler avec votre binôme pour que vous soyez en harmonie, pour que les besoins de ton chien soient comblés et que ça fonctionne avec les tiens.  
+Et **l'obéissance** dans tout ça? On apprend tout ce dont on a besoin bien sûr, mais attention, l'obéissance est un outil ponctuel, pratique pour l'humain, pas une manière de vivre au quotidien pour le chien.  
+  Tu veux qu'il aille dans son panier et qu'il sache y rester?  
+✅ Ok, avec moi tu apprendras à faire de son panier l'endroit où il a envie d'aller.  
+  Tu veux qu'il marche au pied par moment parce que c'est pratique?  
+✅ Ok avec moi, tu apprendras à en faire un jeu de complices.  
+  Tu veux qu'il revienne quand tu l'appelles?  
+✅ Ok, avec moi tu apprendras à te rendre plus intéressant-e qu'un copain chien.   
 
-👉 Je ne travaille jamais <span class="highlight">sans toi</span> : tu participes aux séances pour pouvoir continuer sereinement au quotidien.
+
+Chien peureux, réactif, agressif, mordeur ?  
+👉 Tu es au bon endroit, je suis **spécialisée dans l'accompagnement de la réactivité** , avec une approche d'**éducation canine positive**, basée sur le **respect du chien**.  
+
+🚫 Ce que je ne vais pas faire: cris, pression psychologique, outils cohercitif, méthodes douloureuses ou inconfortables... Et bien sûr, je ne vais pas faire ça avec toi non plus, ni: te culpabiliser ou t'obliger à être dans une situation qui te met mal à l'aise.  
+
+
+👉 Ce que toi tu devras faire: accepter de travailler avec les <span class="highlight">récompenses</span>, celle qui est le plus appréciée des chiens c'est la nourriture.  
+On utilise aussi les récompenses verbales, de jeu ou de caresses. Mais la plupart du temps, on a besoin de la plus efficace 🍗🍗🍗 .  
+
+👉 Je ne travaille jamais <span class="highlight">sans toi</span> : tu participes aux séances pour pouvoir continuer sereinement au quotidien.   
+
+      📌 Qui peut dire si ma façon de travailler est vraiment respectueuse du bien-être du chien?  
+      En France, une seule certification pour nous autoriser à travailler comme éducateur canin, l'ACACED. C'est une formation en ligne de quelques heures. C'est une obligation, mais absolument pas un gage d'éthique.  L'association MFEC (Mouvement Français des Éducateurs Canins) est aujourd'hui la seule instance qui peut certifier de nos méthodes éthiques, c'est à nous éducateurs de faire la démarche. J'ai donc ma certification depuis 2024.  
 
 ![Séance d'éducation canine – travail du jeu et de la relation](../assets/images/Séance-individuelle-femme-avec-son-chien.jpg)
 
