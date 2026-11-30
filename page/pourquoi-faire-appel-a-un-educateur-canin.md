@@ -68,8 +68,9 @@ On utilise aussi les récompenses verbales, de jeu ou de caresses. Mais la plupa
 
 👉 Je ne travaille jamais <span class="highlight">sans toi</span> : tu participes aux séances pour pouvoir continuer sereinement au quotidien.   
 
-      📌 Qui peut dire si ma façon de travailler est vraiment respectueuse du bien-être du chien?  
-      En France, une seule certification pour nous autoriser à travailler comme éducateur canin, l'ACACED. C'est une formation en ligne de quelques heures. C'est une obligation, mais absolument pas un gage d'éthique.  L'association MFEC (Mouvement Français des Éducateurs Canins) est aujourd'hui la seule instance qui peut certifier de nos méthodes éthiques, c'est à nous éducateurs de faire la démarche. J'ai donc ma certification depuis 2024.  
+📢 Qui peut dire si ma façon de travailler est vraiment respectueuse du bien-être du chien?📢  
+En France, une seule certification pour nous autoriser à travailler comme éducateur canin, l'ACACED. C'est une formation en ligne de quelques heures. C'est une obligation, mais absolument pas un gage d'éthique.  L'association MFEC (Mouvement Français des Éducateurs Canins) est aujourd'hui la seule instance qui peut certifier de nos méthodes éthiques, c'est à nous éducateurs de faire la démarche.  
+J'ai donc ma certification depuis 2024.  
 
 ![Séance d'éducation canine – travail du jeu et de la relation](../assets/images/Séance-individuelle-femme-avec-son-chien.jpg)
 
