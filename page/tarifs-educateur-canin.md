@@ -24,7 +24,7 @@ Le bilan comportemental est le premier rendez-vous indispensable avant toute mis
 
 Il permet de mieux comprendre ton chien, votre environnement et de construire un plan de travail adapté.
 
-<span class="highlight">Tarif solidaire : 50 € </span>
+<span class="highlight">Tarif solidaire : 50 €</span>  
 Bilan à tarif réduit pour les chiens adoptés en refuge ou association de protection animale <span class="highlight">depuis moins de 6 mois</span>.
 
 ---
@@ -58,20 +58,20 @@ _Exemple : Saint-Genest-Lerpt (14 km A/R, 4km facturés) → + 2 €_
 Les forfaits permettent un accompagnement progressif et cohérent, en fonction des besoins de ton chien et de votre situation.
 
 - [Bases éducatives]({{ '/pourquoi-faire-appel/#bases-éducatives-du-chien' | relative_url }})  
-     #### 🐾 Forfait de base avec lequel on commence tous les suivis
-     #### 3 séances → 160 €
+     #### 🐾 Forfait de base avec lequel on commence tous les suivis   
+     #### 3 séances → 160 €  
 
 - [Rééducation et troubles du comportement]({{ '/pourquoi-faire-appel/#rééducation-et-troubles-du-comportement' | relative_url }})  
-  🐾 le nombre de séances n'est pas défini à l'avance, il dépend de l'évolution du binôme humain-chien, on ajoute souvent au moins 2 séances au forfait de base  
-            + 2 séances → 100 €  
-            + 2 séances suivantes → 90 €  
+  🐾 le nombre de séances n'est pas défini à l'avance, il dépend de l'évolution du binôme humain-chien, on ajoute au moins 2 séances au forfait de base  
+            <span class="highlight">+ 2 séances → 100 €</span>    
+             <span class="highlight">+ 2 séances suivantes → 90 €</span>    
 
 - [Chien peureux, agressif ou troubles du développement]({{ '/pourquoi-faire-appel/#chien-peureux-ou-agressif' | relative_url }})  
-  🐾 le nombre de séances n'est pas défini à l'avance, il dépend de l'évolution du binôme humain-chien, on ajoute souvent au moins 4 séances au forfait de base  
+  🐾 le nombre de séances n'est pas défini à l'avance, il dépend de l'évolution du binôme humain-chien, on ajoute au moins 4 séances au forfait de base  
              + 2 séances → 100 €  
             + 2 séances suivantes → 90 €  
   
-🐾 A partir de la <span class="highlight">8ème séances</span> : <span class="highlight">40 € / séance</span>  
+🐾 A partir de la <span class="highlight">8ème séance</span> : <span class="highlight">40 € / séance</span>  
 
 ---
 
