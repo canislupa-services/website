@@ -14,7 +14,7 @@ Mon travail repose sur une **méthode positive**, sans violence ni contrainte.
 Je cherche à comprendre pourquoi ton chien agit comme il le fait, je t'aide à lire ses signaux de communication, puis je te propose des exercices adaptés.  
 
 <div class="cta-center">
-  <a class="bouton-vert" href="{{ '/pourquoi-faire-appel-a-un-educateur-canin/#L'éducation positive comme éthique' | relative_url }}">En savoir plus</a>
+  <a class="bouton-vert" href="{{ '/pourquoi-faire-appel-a-un-educateur-canin/' | relative_url }}">En savoir plus</a>
 </div>
 
 **Secteur :** Saint-Étienne et alentours, Firminy, Roche-la-Molière, Villars, La Talaudière, Saint-Jean-Bonnefond, Planfoy...  
